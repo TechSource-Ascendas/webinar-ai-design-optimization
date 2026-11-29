@@ -1,4 +1,19 @@
 # **Optimizing Vehicle Design Using AI and Simscape&trade;**
+
+<!-- repo-summary:start -->
+Webinar demo: train a surrogate AI model from a Simscape Multibody vehicle model and use it to explore and optimize suspension design parameters.
+
+| | |
+|---|---|
+| **Type** | Webinar |
+| **For** | Industry |
+| **Tested on** | MATLAB R2025b |
+| **Products** | Simulink, Simscape, Simscape Multibody, Simscape Driveline, Simscape Electrical, Simscape Fluids, Deep Learning Toolbox, Statistics and Machine Learning Toolbox, Optimization Toolbox, Simulink Design Optimization, Stateflow, System Identification Toolbox, Vehicle Dynamics Blockset, Automated Driving Toolbox, Parallel Computing Toolbox |
+| **Hardware** | None needed |
+
+**Start here:** Open `SSVT_Susp_Opt.prj`, then follow the folders in `Workflows/` in order.
+<!-- repo-summary:end -->
+
 Copyright 2025 The MathWorks, Inc.
 
 This example shows the workflow to create a surrogate AI model using 
